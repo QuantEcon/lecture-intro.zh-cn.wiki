@@ -2,7 +2,7 @@
 
 > Example: First let's import the packages -> 首先，我们导入所需的库。
 
-
+## Terminology | 术语
 | English Term | Simplified Chinese Translation |
 |--------------|--------------------------------|
 | Accessible state | 可达状态 |
