@@ -164,7 +164,7 @@
 | Log-normal distribution | 对数正态分布 |
 | Long-Run Growth | 长期增长 |
 | Lorenz curve | 洛伦兹曲线 |
-| Marginal distribution | 边际分布 |
+| Marginal distribution | 边缘分布 |
 | Marginal product of capital | 资本边际产量 |
 | Marginal propensity to consume | 边际消费倾向 |
 | Marginal propensity to save | 边际储蓄倾向 |
