@@ -27,3 +27,9 @@ $$
 equation
 $$ (label)
 ```
+
+2. Always leave some spacing between code blocks and the main text.
+
+## Styles
+
+1. Replace wikipedia links with Baidu Baike or something equivalent.
