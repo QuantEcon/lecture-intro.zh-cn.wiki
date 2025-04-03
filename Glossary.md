@@ -83,6 +83,7 @@
 | Eigenvector centrality | 特征向量中心性 |
 | Eigenvector decomposition | 特征向量分解 |
 | Elasticity of substitution | 替代弹性 |
+| Empirical Distribution | 经验分布 |
 | Equalizing Difference Model | 均衡差异模型 |
 | Ergodicity | 遍历性 |
 | Euclidean distance | 欧几里得距离 |
