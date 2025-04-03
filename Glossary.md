@@ -98,6 +98,7 @@
 | Financial repression | 金融压抑 |
 | Finite horizon | 有限视界 |
 | First fundamental welfare theorem | 福利经济学第一定理 |
+| First Moment | 一阶矩 |
 | Fiscal policy multiplier | 财政政策乘数 |
 | Fiscal theory | 财政理论 |
 | Fiscal theory of price levels | 价格水平的财政理论 |
