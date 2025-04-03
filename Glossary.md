@@ -272,7 +272,7 @@
 | Strong law of large numbers | 强大数定律 |
 | Strongly connected | 强连通的 |
 | Successive approximation | 逐次近似 |
-| Support | 支持 ｜
+| Support | 支持 |
 | Sum of the squared residuals (SSR) | 残差平方和 |
 | Survey of Consumer Finances | 消费者财务调查 |
 | Tail index | 尾指数 |
