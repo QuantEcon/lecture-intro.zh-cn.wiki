@@ -62,7 +62,7 @@
 | Corporate tax rate | 企业税率 |
 | Cost function | 成本函数 |
 | Cost-to-go function | 代价函数 |
-| Counter CDF (CCDF) | 余累积分布函数 |
+| Counter CDF (CCDF) | 反累积分布函数 |
 | Cumulative distribution function | 累积分布函数 |
 | Cyclical price dynamics | 周期性价格动态 |
 | de Moivre's theorem | 棣莫弗定理 |
