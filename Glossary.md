@@ -206,6 +206,7 @@
 | Oil Crisis | 石油危机 |
 | Open market operations | 公开市场操作 |
 | Optimal path | 最优路径 |
+| Optimal policy | 最优策略 |
 | Ordinary Least Squares | 普通最小二乘法 |
 | Output elasticity of capital | 资本产出弹性 |
 | Output multiplier | 产出乘数 |
